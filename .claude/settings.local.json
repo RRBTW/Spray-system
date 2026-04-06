@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(wc -l /home/d-grape/Downloads/Spray-system-main/Drivers/STM32F4xx_HAL_Driver/Src/*.c)"
-    ]
-  }
-}
