@@ -1,0 +1,20 @@
+# Временные папки компиляции
+Debug/
+Release/
+bin/
+obj/
+
+# Локальные файлы CubeIDE
+.settings/
+.metadata/
+*.log
+
+# Результаты сборки
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Скрытые файлы ОС
+.DS_Store
